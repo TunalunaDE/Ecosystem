@@ -5,6 +5,12 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # Lamp shades for the noknok LEDs 16x (ready-made STLs)
 
+## Download
+
+- One part: click the `.stl` file in this folder, then the download button at the top right of the file view.
+- Everything: on the repository start page choose **Code > Download ZIP**; the files are in `mechanical/lamp-shades/`.
+- None of these shades has been test-printed yet (details below).
+
 Three decorative shades that twist onto the **same ø44 bayonet** as the reference dome lid. They are
 new lid styles in the Housing Configurator (`Ecosystem/mechanical/housing-configurator/main.js`, branch
 merged in PR 2). Each one reuses `domeGeo()` and `domeLidCuts()`, so
